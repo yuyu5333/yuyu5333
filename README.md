@@ -1,10 +1,10 @@
 ## Hi there 👋 I'm Jay
 
-LLM Infrastructure Engineer @ ByteDance Volcano Engine. Previously interned at Huawei. M.S. in Computer Science from **Northwestern Polytechnical University**.
+LLM Infrastructure Engineer @ Ant Group. Previously at ByteDance Volcano Engine, and interned at Huawei. M.S. in Computer Science from **Northwestern Polytechnical University**.
 
 ### 🔭 Currently
 
-Working on **LLM Infrastructure** — inference, training, **INT4 quantization**, and system-level optimization for large-scale models.
+Working on **LLM Infrastructure** — inference, training, quantization, and system-level optimization for large-scale models.
 
 ### 🌱 Open Source
 
@@ -18,4 +18,4 @@ Contributor to:
 
 ### 📫 Contact
 
-wangyuzhan@bytedance.com · wyz_yy@mail.nwpu.edu.cn · 1812107659@qq.com
+wangyuzhan.wyz@antgroup.com · wyz_yy@mail.nwpu.edu.cn · 1812107659@qq.com
