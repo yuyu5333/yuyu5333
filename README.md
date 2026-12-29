@@ -14,9 +14,7 @@ Contributor to:
 
 ### 🪐 Side Projects
 
-[**COSMOS**](https://yuyu5333.github.io/observable-universe/) is an interactive 3D atlas of the universe. Pick a view to start exploring.
-
-<https://yuyu5333.github.io/observable-universe/> · [Source code](https://github.com/yuyu5333/observable-universe)
+[**COSMOS**](https://yuyu5333.github.io/observable-universe/) is an interactive 3D atlas of the universe. Pick a view to start exploring. [Source code](https://github.com/yuyu5333/observable-universe)
 
 <p align="center">
   <a href="https://yuyu5333.github.io/observable-universe/#v=0,0,0,1,0,0,0&amp;layers=1111"><img src="assets/cosmos/solar-system.png" alt="Solar System" width="32%"></a>
