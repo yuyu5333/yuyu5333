@@ -17,9 +17,9 @@ Contributor to:
 [**COSMOS**](https://yuyu5333.github.io/observable-universe/) is an interactive 3D atlas of the universe. Pick a view to start exploring. [observable-universe](https://github.com/yuyu5333/observable-universe)
 
 <p align="center">
-  <a href="https://yuyu5333.github.io/observable-universe/#v=0,0,0,1,0,0,0&amp;layers=1111"><img src="assets/cosmos/solar-system.png" alt="Solar System" width="32%"></a>
-  <a href="https://yuyu5333.github.io/observable-universe/#v=2,0,0,1,0,0,0&amp;layers=1111"><img src="assets/cosmos/milky-way.png" alt="Milky Way" width="32%"></a>
-  <a href="https://yuyu5333.github.io/observable-universe/"><img src="assets/cosmos/observable-universe.png" alt="Observable Universe" width="32%"></a>
+  <a href="https://yuyu5333.github.io/observable-universe/#v=0,2.16,-0.205,1.24,0,0,0&amp;orbit=1.08&amp;layers=1111"><img src="assets/cosmos/solar-system.png" alt="Solar System" width="32%"></a>
+  <a href="https://yuyu5333.github.io/observable-universe/#v=2,0.15,-0.12,1.19,0,0,0&amp;orbit=0.085&amp;layers=1101"><img src="assets/cosmos/milky-way.png" alt="Milky Way" width="32%"></a>
+  <a href="https://yuyu5333.github.io/observable-universe/#v=6,-0.28,0.06,1.07,0,0,0&amp;layers=1101"><img src="assets/cosmos/observable-universe.png" alt="Observable Universe" width="32%"></a>
 </p>
 
 ### 🛠️ Tech Stack
