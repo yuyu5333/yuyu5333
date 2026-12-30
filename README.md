@@ -1,16 +1,17 @@
 ## Hi there 👋 I'm Jay
 
-LLM Infrastructure Engineer @ Ant Group. Previously at ByteDance Volcano Engine, and interned at Huawei. M.S. in Computer Science from **Northwestern Polytechnical University**.
+I’m an **LLM Infrastructure Engineer** at Ant Group, working on inference, training, quantization, and system-level optimization. I previously worked at ByteDance Volcano Engine and interned at Huawei. I hold an M.S. in Computer Science from **Northwestern Polytechnical University**.
 
-### 🔭 Currently
+### 🌱 Open Source Contributions
 
-Working on **LLM Infrastructure** — inference, training, quantization, and system-level optimization for large-scale models.
+[**sgl-project/sglang**](https://github.com/sgl-project/sglang) — Fast serving framework for LLMs and VLMs.<br>
+[**ByteDance-Seed/VeOmni**](https://github.com/ByteDance-Seed/VeOmni) — Omni-modal training framework.
 
-### 🌱 Open Source
+### 🚀 Featured Projects
 
-Contributor to:
-- [**sgl-project/sglang**](https://github.com/sgl-project/sglang) — Fast serving framework for LLMs and VLMs.
-- [**ByteDance-Seed/VeOmni**](https://github.com/ByteDance-Seed/VeOmni) — Omni-modal training framework.
+[**how-to-quantize-llm**](https://github.com/yuyu5333/how-to-quantize-llm) — 12 hands-on lessons in LLM quantization.
+
+[Run the first experiment](https://github.com/yuyu5333/how-to-quantize-llm#run-your-first-experiment) · [Compare formats](https://github.com/yuyu5333/how-to-quantize-llm#compare-quantization-formats) · [Explore five case studies](https://github.com/yuyu5333/how-to-quantize-llm#five-model-case-studies)
 
 ### 🪐 Side Projects
 
